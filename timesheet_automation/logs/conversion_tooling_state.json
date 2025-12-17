@@ -1,0 +1,27 @@
+{
+  "fingerprint": {
+    "program_dir": "C:\\Program Files\\LibreOffice\\program",
+    "soffice_path": "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+    "unoconv_cli": "",
+    "unoconv_script": "C:\\Program Files\\LibreOffice\\program\\unoconv.py",
+    "unoconv_invocation": "C:\\Users\\manit\\Timesheet Automation Email\\.venv\\Scripts\\python.exe C:\\Program Files\\LibreOffice\\program\\unoconv.py"
+  },
+  "checked_at": "2025-12-13T15:46:24.381059",
+  "results": [
+    {
+      "name": "LibreOffice headless version",
+      "status": "OK",
+      "detail": "version reported"
+    },
+    {
+      "name": "unoconv availability",
+      "status": "OK",
+      "detail": "unoconv 0.8.2\nWritten by Dag Wieers <dag@wieers.com>\nHomepage at http://dag.wieers.com/home-made/unoconv/\n\nplatform nt/win32\npython 3.11.14 (main, Nov  6 2025, 16:47:03) [MSC v.1929 64 bit (AMD64)]\nLibreOffice 25.8.3.2"
+    },
+    {
+      "name": "Conversion smoke test",
+      "status": "OK",
+      "detail": "xlsx to PDF conversion succeeded via unoconv"
+    }
+  ]
+}

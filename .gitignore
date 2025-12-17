@@ -1,0 +1,35 @@
+# Ignore virtual environment
+venv/
+env/
+ENV/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignore temporary files
+tmp/
+*.log
+*.csv
+
+# Ignore test files
+test.xlsx
+test_output.pdf
+test_conversion.py
+
+# Ignore sensitive config (if using environment variables later)
+.env
+config.ini
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore rejected files folder
+rejected/
+
+# Keep logs folder structure but ignore log contents
+logs/*.log
+logs/*.csv

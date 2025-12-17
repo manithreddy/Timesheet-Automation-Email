@@ -1,0 +1,13 @@
+
+# Timesheet Automation Pipeline Requirements
+pypdf==6.3.0
+openpyxl==3.1.5
+python-docx
+reportlab==4.4.4
+pillow
+lxml
+dropbox
+boxsdk
+pandas
+streamlit
+PyJWT[crypto]
